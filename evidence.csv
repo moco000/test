@@ -1,0 +1,4 @@
+id,name,img,description
+flyer,開店セールのチラシ,assets/img/evidence_flyer.png,レストラン「カミナリ亭」の開店セールチラシです\n今日の営業時間は11時からと大きく書かれている\n証言の事件時刻と矛盾している
+camera,監視カメラの記録,assets/img/evidence_camera.png,ホールの一部だけが映っている監視カメラの静止画\n時刻表示はなく決定的な証拠にはなりにくい
+pot,割れたつぼの写真,assets/img/evidence_pot.png,粉々に割れた高級つぼの写真\n割れた結果だけが分かりいつ割れたかは特定できない

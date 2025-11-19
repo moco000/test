@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>逆転チュートリアル裁判</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- 画面全体の黒フェード用レイヤー -->
+  <div id="screen-fade"></div>
+
+  <div id="game-root">
+    <header id="game-header">
+      <h1>逆転チュートリアル裁判</h1>
+      <div id="header-buttons">
+        <button id="btn-evidence">証拠品</button>
+        <button id="btn-restart">最初から</button>
+      </div>
+    </header>
+
+    <main id="game-main">
+      <div id="courtroom">
+        <div id="bg-layer"></div>
+        <div id="character-left" class="character">
+          <!-- 初期表示は弁護士 -->
+          <img id="char-left-img" src="assets/img/defense.png" alt="弁護側" />
+        </div>
+        <div id="character-right" class="character">
+          <!-- 初期表示は検事 -->
+          <img id="char-right-img" src="" alt="none" />
+        </div>
+      </div>
+
+      <section id="ui-panel">
+        <div id="status-bar">
+          <div id="phase-label">チュートリアル</div>
+          <div id="life-bar-wrapper">
+            信用度:
+            <div id="life-bar">
+              <div id="life-bar-fill"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="name-box"></div>
+
+        <div id="message-box">
+          <p id="message-text"></p>
+        </div>
+
+        <div id="choice-box" class="hidden"></div>
+
+        <div id="control-bar">
+          <button id="btn-next">▶ すすむ</button>
+        </div>
+      </section>
+    </main>
+
+    <footer id="game-footer">
+      <small>※ これはファンメイドのチュートリアル風ミニゲームです。</small>
+    </footer>
+  </div>
+
+  <!-- 証拠品ウィンドウ -->
+  <div id="evidence-overlay" class="hidden">
+    <div id="evidence-panel">
+      <div id="evidence-header">
+        <span>証拠品一覧</span>
+        <button id="btn-evidence-close">✕</button>
+      </div>
+      <div id="evidence-grid">
+        <!-- JS で証拠品アイコンを生成 -->
+      </div>
+      <div id="evidence-detail">
+        <div id="evidence-detail-name"></div>
+        <div id="evidence-detail-text"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
